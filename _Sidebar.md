@@ -10,7 +10,7 @@ Notes for editors:
 
 **Get Started**
 
-- [Installation](Installation)
-- [Contributing](Contribute)
-- [Development Setup](Local-Development-Setup)
-- [Build from Source](Build-from-Source)
+*   [Installation](Installation)
+*   [Contributing](Contribute)
+*   [Development Setup](Local-Development-Setup)
+*   [Build from Source](Build-from-Source)
